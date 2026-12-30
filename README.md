@@ -1,6 +1,6 @@
 # Járműipari galaxis
 
-Jelszóval védett, interaktív 2D/3D térkép a világ járműmárkáiról és tulajdonosaikról.
+Jelszóval védett, interaktív 2D/3D térkép és földgömb a világ járműmárkáiról, gyárairól és tulajdonosaikról.
 
 **▶ https://fecoaiall.github.io/jarmuipari-galaxis/**
 
